@@ -1,3 +1,10 @@
 function Aubrey() constructor{
 
+    var Aubreynekotext = ""
+
+    var Aubreyangeltext = ""
+
+    var AubreySocktext = ""
+
+
 }
