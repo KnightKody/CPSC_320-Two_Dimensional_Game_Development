@@ -20,6 +20,8 @@ function OldMan() {
 function Sock(){
     var Socktext = "Hey, you! Yeah you. Come here. \n"+
     "I think I saw one of your space ship pieces go through one of the other arts exhibits."
+    var Socktext2 = "Just let us down and we’ll help you. Though i think only one of us can be let down \n" +
+    "at a time. Plus I know where one piece is while the Candle knoes where the other is."
 }
 
 function Candle(){
