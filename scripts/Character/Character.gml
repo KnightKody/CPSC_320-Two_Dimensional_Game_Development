@@ -3,7 +3,8 @@
 function Characters(Aubrey, Dialouge) constuctor{
 
 function Neko(){
-    var Nekotext = ""
+    var Nekotext = "Well, I thought you’d be gone now. Seems I was wrong. Here I think I know where the last piece is."
+    var Nekotext = "Go ahead and explore I’ll be setting up the lab for opening."
 }
 
 function Angel() {
@@ -14,6 +15,8 @@ function OldMan() {
     var OldManText = "Yeah, I did. I put it in the garbage but it might have been taken out already."
 }
 
+
+//add the choice of which character Aubrey will go with in this set of functions.
 function Sock(){
     var Socktext = "Hey, you! Yeah you. Come here. \n"+
     "I think I saw one of your space ship pieces go through one of the other arts exhibits."
