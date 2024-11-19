@@ -1,5 +1,6 @@
 // Script assets have changed for v2.3.0 see
 // https://help.yoyogames.com/hc/en-us/articles/360005277377 for more information
+//we need to add the dailgue box in order for the dialgue to pop up. dont know which object we are using though.
 function Characters(Aubrey, Dialouge) constuctor{
 
 function Neko(){
