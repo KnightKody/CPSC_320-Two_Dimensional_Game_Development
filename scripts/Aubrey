@@ -1,5 +1,6 @@
 function Aubrey() constructor{
 
+function Aubreydialogue() {
     var Aubreynekotext = ""
 
     var Aubreyangeltext = ""
@@ -10,4 +11,5 @@ function Aubrey() constructor{
 
     var Aubreycandletext = ""
 
+    }
 }
