@@ -23,11 +23,13 @@ function Sock(){
     "I think I saw one of your space ship pieces go through one of the other arts exhibits."
     var Socktext2 = "Just let us down and we’ll help you. Though i think only one of us can be let down \n" +
     "at a time. Plus I know where one piece is while the Candle knoes where the other is."
+    "I'll take you to the classroom then since I know where that piece is."
 }
 
 function Candle(){
     var Candletext = "Yeah! And there was another loud crash in one of the art studios on this floor. \n" +
      "If you take us down, we can help you find the pieces to your ship!"
+    var Candletext2 = "I know where the art exhibit is so follow me!"
     }
 
 }
