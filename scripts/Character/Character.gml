@@ -1,5 +1,6 @@
 // Script assets have changed for v2.3.0 see
 // https://help.yoyogames.com/hc/en-us/articles/360005277377 for more information
+
 //we need to add the dailgue box in order for the dialgue to pop up. dont know which object we are using though.
 function Characters(Aubrey, Dialouge) constructor{
 
@@ -22,7 +23,7 @@ function Sock(){
     var Socktext = "Hey, you! Yeah you. Come here. \n"+
     "I think I saw one of your space ship pieces go through one of the other arts exhibits."
     var Socktext2 = "Just let us down and we’ll help you. Though i think only one of us can be let down \n" +
-    "at a time. Plus I know where one piece is while the Candle knoes where the other is."
+    "at a time. Plus I know where one piece is while the Candle knoes where the other is. \n" +
     "I'll take you to the classroom then since I know where that piece is."
 }
 
