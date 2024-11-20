@@ -6,7 +6,7 @@ function Characters(Aubrey, Dialouge) constructor{
 
 function Neko(){
     var Nekotext = "Well, I thought you’d be gone now. Seems I was wrong. Here I think I know where the last piece is."
-    var Nekotext = "Go ahead and explore I’ll be setting up the lab for opening."
+    var Nekotext2 = "Go ahead and explore I’ll be setting up the lab for opening."
 }
 
 function Angel() {
