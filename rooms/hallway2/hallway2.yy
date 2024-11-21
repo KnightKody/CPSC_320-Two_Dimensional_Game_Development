@@ -1,5 +1,5 @@
 {
-  "$GMRoom":"",
+  "$GMRoom":"v1",
   "%Name":"hallway2",
   "creationCodeFile":"",
   "inheritCode":false,
