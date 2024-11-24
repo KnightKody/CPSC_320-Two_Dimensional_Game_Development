@@ -28,8 +28,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"spr_hallway2",
-    "path":"sprites/spr_hallway2/spr_hallway2.yy",
+    "name":"spr_hallway2_needretake",
+    "path":"sprites/spr_hallway2_needretake/spr_hallway2_needretake.yy",
   },
   "spriteMaskId":null,
   "visible":true,
