@@ -28,8 +28,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"Kia_The_Sock",
-    "path":"sprites/Kia_The_Sock/Kia_The_Sock.yy",
+    "name":"spr_kiasock",
+    "path":"sprites/spr_kiasock/spr_kiasock.yy",
   },
   "spriteMaskId":null,
   "visible":true,

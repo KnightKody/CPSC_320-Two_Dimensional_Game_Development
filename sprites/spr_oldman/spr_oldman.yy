@@ -1,6 +1,6 @@
 {
   "$GMSprite":"",
-  "%Name":"spr_ethan",
+  "%Name":"spr_oldman",
   "bboxMode":0,
   "bbox_bottom":493,
   "bbox_left":100,
@@ -24,7 +24,7 @@
   "layers":[
     {"$GMImageLayer":"","%Name":"5a4d41c2-427e-45a4-b37d-af30fed2f56c","blendMode":0,"displayName":"default","isLocked":false,"name":"5a4d41c2-427e-45a4-b37d-af30fed2f56c","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
-  "name":"spr_ethan",
+  "name":"spr_oldman",
   "nineSlice":null,
   "origin":4,
   "parent":{
@@ -36,7 +36,7 @@
   "resourceVersion":"2.0",
   "sequence":{
     "$GMSequence":"",
-    "%Name":"spr_ethan",
+    "%Name":"spr_oldman",
     "autoRecord":true,
     "backdropHeight":768,
     "backdropImageOpacity":0.5,
@@ -60,7 +60,7 @@
       "resourceType":"KeyframeStore<MomentsEventKeyframe>",
       "resourceVersion":"2.0",
     },
-    "name":"spr_ethan",
+    "name":"spr_oldman",
     "playback":1,
     "playbackSpeed":2.0,
     "playbackSpeedType":0,
@@ -72,16 +72,16 @@
     "tracks":[
       {"$GMSpriteFramesTrack":"","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<SpriteFrameKeyframe>":"","Keyframes":[
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"0e458f5f-9838-4da9-a576-96770d95b3f1","path":"sprites/spr_ethan/spr_ethan.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"0e458f5f-9838-4da9-a576-96770d95b3f1","path":"sprites/spr_oldman/spr_oldman.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
               },"Disabled":false,"id":"add6d872-b4b3-4858-9df8-1028aba67af6","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"2fb53a37-c76d-41fb-a1a4-844ec38250f0","path":"sprites/spr_ethan/spr_ethan.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"2fb53a37-c76d-41fb-a1a4-844ec38250f0","path":"sprites/spr_oldman/spr_oldman.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
               },"Disabled":false,"id":"267344fc-a042-46e5-9981-08bc33290c9e","IsCreationKey":false,"Key":1.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"704b1c15-4c3d-4a17-b156-a537d617936e","path":"sprites/spr_ethan/spr_ethan.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"704b1c15-4c3d-4a17-b156-a537d617936e","path":"sprites/spr_oldman/spr_oldman.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
               },"Disabled":false,"id":"84941c25-b547-4d34-b47d-35c90c3a604a","IsCreationKey":false,"Key":2.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"bf0d6ef3-9591-4f55-b511-8a8608379dc8","path":"sprites/spr_ethan/spr_ethan.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"bf0d6ef3-9591-4f55-b511-8a8608379dc8","path":"sprites/spr_oldman/spr_oldman.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
               },"Disabled":false,"id":"e34efaaa-1283-49cd-89ca-c7d452c7b192","IsCreationKey":false,"Key":3.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
           ],"resourceType":"KeyframeStore<SpriteFrameKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"frames","resourceType":"GMSpriteFramesTrack","resourceVersion":"2.0","spriteId":null,"trackColour":0,"tracks":[],"traits":0,},
     ],

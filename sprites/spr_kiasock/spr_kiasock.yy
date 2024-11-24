@@ -1,6 +1,6 @@
 {
   "$GMSprite":"",
-  "%Name":"Kia_The_Sock",
+  "%Name":"spr_kiasock",
   "bboxMode":0,
   "bbox_bottom":285,
   "bbox_left":88,
@@ -23,7 +23,7 @@
   "layers":[
     {"$GMImageLayer":"","%Name":"fbf55397-e024-47a1-a9bd-01f8638a93ea","blendMode":0,"displayName":"default","isLocked":false,"name":"fbf55397-e024-47a1-a9bd-01f8638a93ea","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
-  "name":"Kia_The_Sock",
+  "name":"spr_kiasock",
   "nineSlice":null,
   "origin":4,
   "parent":{
@@ -35,7 +35,7 @@
   "resourceVersion":"2.0",
   "sequence":{
     "$GMSequence":"",
-    "%Name":"Kia_The_Sock",
+    "%Name":"spr_kiasock",
     "autoRecord":true,
     "backdropHeight":768,
     "backdropImageOpacity":0.5,
@@ -59,7 +59,7 @@
       "resourceType":"KeyframeStore<MomentsEventKeyframe>",
       "resourceVersion":"2.0",
     },
-    "name":"Kia_The_Sock",
+    "name":"spr_kiasock",
     "playback":1,
     "playbackSpeed":2.0,
     "playbackSpeedType":0,
@@ -71,13 +71,13 @@
     "tracks":[
       {"$GMSpriteFramesTrack":"","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<SpriteFrameKeyframe>":"","Keyframes":[
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"5acf34a5-359a-402e-b438-519f70d57293","path":"sprites/Kia_The_Sock/Kia_The_Sock.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"5acf34a5-359a-402e-b438-519f70d57293","path":"sprites/spr_kiasock/spr_kiasock.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
               },"Disabled":false,"id":"a1d62c8f-bc8a-4f68-a1ea-b43ba0d07137","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"a7ffdc56-3529-4154-9add-97c2fd01b4a7","path":"sprites/Kia_The_Sock/Kia_The_Sock.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"a7ffdc56-3529-4154-9add-97c2fd01b4a7","path":"sprites/spr_kiasock/spr_kiasock.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
               },"Disabled":false,"id":"39072e1f-9d93-42e3-8dea-4d72f8928618","IsCreationKey":false,"Key":1.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"6b53ff95-7991-4c94-b29f-cc488a536a96","path":"sprites/Kia_The_Sock/Kia_The_Sock.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"6b53ff95-7991-4c94-b29f-cc488a536a96","path":"sprites/spr_kiasock/spr_kiasock.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
               },"Disabled":false,"id":"1db203ea-35b5-401c-b4ea-5288c7e01372","IsCreationKey":false,"Key":2.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
           ],"resourceType":"KeyframeStore<SpriteFrameKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"frames","resourceType":"GMSpriteFramesTrack","resourceVersion":"2.0","spriteId":null,"trackColour":0,"tracks":[],"traits":0,},
     ],

@@ -30,8 +30,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"Nate_The_Lamp",
-    "path":"sprites/Nate_The_Lamp/Nate_The_Lamp.yy",
+    "name":"spr_natelamp",
+    "path":"sprites/spr_natelamp/spr_natelamp.yy",
   },
   "spriteMaskId":null,
   "visible":true,
