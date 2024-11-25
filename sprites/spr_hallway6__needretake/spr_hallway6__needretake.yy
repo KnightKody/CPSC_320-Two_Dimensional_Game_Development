@@ -2,9 +2,9 @@
   "$GMSprite":"",
   "%Name":"spr_hallway6__needretake",
   "bboxMode":0,
-  "bbox_bottom":4031,
+  "bbox_bottom":1079,
   "bbox_left":0,
-  "bbox_right":3023,
+  "bbox_right":1919,
   "bbox_top":0,
   "collisionKind":1,
   "collisionTolerance":0,
@@ -16,7 +16,7 @@
   ],
   "gridX":0,
   "gridY":0,
-  "height":4032,
+  "height":1080,
   "HTile":false,
   "layers":[
     {"$GMImageLayer":"","%Name":"ea00a9de-d52a-4068-9958-6eac0943bd36","blendMode":0,"displayName":"default","isLocked":false,"name":"ea00a9de-d52a-4068-9958-6eac0943bd36","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
@@ -86,5 +86,5 @@
   },
   "type":0,
   "VTile":false,
-  "width":3024,
+  "width":1920,
 }

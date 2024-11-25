@@ -2,9 +2,9 @@
   "$GMSprite":"",
   "%Name":"spr_elevator2",
   "bboxMode":0,
-  "bbox_bottom":3023,
+  "bbox_bottom":1079,
   "bbox_left":0,
-  "bbox_right":4031,
+  "bbox_right":1913,
   "bbox_top":0,
   "collisionKind":1,
   "collisionTolerance":0,
@@ -16,7 +16,7 @@
   ],
   "gridX":0,
   "gridY":0,
-  "height":3024,
+  "height":1080,
   "HTile":false,
   "layers":[
     {"$GMImageLayer":"","%Name":"26e1f960-3e61-473f-a56d-73b084602455","blendMode":0,"displayName":"default","isLocked":false,"name":"26e1f960-3e61-473f-a56d-73b084602455","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
@@ -86,5 +86,5 @@
   },
   "type":0,
   "VTile":false,
-  "width":4032,
+  "width":1920,
 }

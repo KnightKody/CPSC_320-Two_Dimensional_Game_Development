@@ -67,6 +67,8 @@
     {"name":"Screw_Driver","order":5,"path":"sprites/Screw_Driver/Screw_Driver.yy",},
     {"name":"Space_Engine1","order":4,"path":"sprites/Space_Engine1/Space_Engine1.yy",},
     {"name":"Space_Panel","order":5,"path":"sprites/Space_Panel/Space_Panel.yy",},
+    {"name":"spr_1floor_worldmap","order":6,"path":"sprites/spr_1floor_worldmap/spr_1floor_worldmap.yy",},
+    {"name":"spr_2floor_worldmap","order":7,"path":"sprites/spr_2floor_worldmap/spr_2floor_worldmap.yy",},
     {"name":"spr_aubrey","order":2,"path":"sprites/spr_aubrey/spr_aubrey.yy",},
     {"name":"spr_backarrow","order":2,"path":"sprites/spr_backarrow/spr_backarrow.yy",},
     {"name":"spr_elevator_retake","order":10,"path":"sprites/spr_elevator_retake/spr_elevator_retake.yy",},

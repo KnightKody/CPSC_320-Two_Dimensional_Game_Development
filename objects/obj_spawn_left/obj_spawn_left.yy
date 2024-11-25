@@ -1,11 +1,11 @@
 {
   "$GMObject":"",
-  "%Name":"obj_spawn_right",
+  "%Name":"obj_spawn_left",
   "eventList":[
     {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":4,"eventType":6,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
   ],
   "managed":true,
-  "name":"obj_spawn_right",
+  "name":"obj_spawn_left",
   "overriddenProperties":[],
   "parent":{
     "name":"FloorOne",
@@ -33,8 +33,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"spr_frontarrow",
-    "path":"sprites/spr_frontarrow/spr_frontarrow.yy",
+    "name":"spr_backarrow",
+    "path":"sprites/spr_backarrow/spr_backarrow.yy",
   },
   "spriteMaskId":null,
   "visible":true,
