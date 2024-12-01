@@ -1,0 +1,43 @@
+{
+  "$GMObject":"",
+  "%Name":"obj_FT_hallway_up",
+  "eventList":[
+    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":4,"eventType":6,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
+  ],
+  "managed":true,
+  "name":"obj_FT_hallway_up",
+  "overriddenProperties":[],
+  "parent":{
+    "name":"FloorTwo",
+    "path":"folders/Objects/HUD/FloorTwo.yy",
+  },
+  "parentObjectId":null,
+  "persistent":false,
+  "physicsAngularDamping":0.1,
+  "physicsDensity":0.5,
+  "physicsFriction":0.2,
+  "physicsGroup":1,
+  "physicsKinematic":false,
+  "physicsLinearDamping":0.1,
+  "physicsObject":false,
+  "physicsRestitution":0.1,
+  "physicsSensor":false,
+  "physicsShape":1,
+  "physicsShapePoints":[],
+  "physicsStartAwake":true,
+  "properties":[],
+  "resourceType":"GMObject",
+  "resourceVersion":"2.0",
+  "solid":false,
+  "spriteId":{
+<<<<<<< HEAD:objects/obj_hallway2/obj_hallway2.yy
+    "name":"spr_hallway2_needretake",
+    "path":"sprites/spr_hallway2_needretake/spr_hallway2_needretake.yy",
+=======
+    "name":"spr_uparrow",
+    "path":"sprites/spr_uparrow/spr_uparrow.yy",
+>>>>>>> e845a584645dc8e317a54407eadd473eb532f80c:objects/obj_FT_hallway_up/obj_FT_hallway_up.yy
+  },
+  "spriteMaskId":null,
+  "visible":true,
+}

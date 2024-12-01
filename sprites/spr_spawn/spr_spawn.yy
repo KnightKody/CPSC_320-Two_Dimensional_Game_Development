@@ -2,9 +2,15 @@
   "$GMSprite":"",
   "%Name":"spr_spawn",
   "bboxMode":0,
+<<<<<<< HEAD
   "bbox_bottom":3023,
   "bbox_left":0,
   "bbox_right":4031,
+=======
+  "bbox_bottom":1071,
+  "bbox_left":0,
+  "bbox_right":1437,
+>>>>>>> e845a584645dc8e317a54407eadd473eb532f80c
   "bbox_top":0,
   "collisionKind":1,
   "collisionTolerance":0,
@@ -16,14 +22,38 @@
   ],
   "gridX":0,
   "gridY":0,
-  "height":3024,
+  "height":1080,
   "HTile":false,
   "layers":[
     {"$GMImageLayer":"","%Name":"283d48f8-f571-40bc-96ab-21ca72d94d0e","blendMode":0,"displayName":"default","isLocked":false,"name":"283d48f8-f571-40bc-96ab-21ca72d94d0e","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
   "name":"spr_spawn",
+<<<<<<< HEAD
   "nineSlice":null,
   "origin":4,
+=======
+  "nineSlice":{
+    "$GMNineSliceData":"",
+    "bottom":0,
+    "enabled":false,
+    "guideColour":[4294902015,4294902015,4294902015,4294902015,],
+    "highlightColour":1728023040,
+    "highlightStyle":0,
+    "left":0,
+    "resourceType":"GMNineSliceData",
+    "resourceVersion":"2.0",
+    "right":0,
+    "tileMode":[
+      0,
+      0,
+      0,
+      0,
+      0,
+    ],
+    "top":0,
+  },
+  "origin":0,
+>>>>>>> e845a584645dc8e317a54407eadd473eb532f80c
   "parent":{
     "name":"Floor 1",
     "path":"folders/Sprites/Background/Floor 1.yy",
@@ -86,5 +116,5 @@
   },
   "type":0,
   "VTile":false,
-  "width":4032,
+  "width":1440,
 }
