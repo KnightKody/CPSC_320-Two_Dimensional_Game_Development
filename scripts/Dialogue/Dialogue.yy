@@ -1,9 +1,9 @@
 {
   "$GMScript":"v1",
-  "%Name":"Character",
+  "%Name":"Dialogue",
   "isCompatibility":false,
   "isDnD":false,
-  "name":"Character",
+  "name":"Dialogue",
   "parent":{
     "name":"Scripts",
     "path":"folders/Scripts.yy",
