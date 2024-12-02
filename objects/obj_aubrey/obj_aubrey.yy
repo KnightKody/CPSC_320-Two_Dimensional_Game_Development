@@ -1,15 +1,15 @@
 {
   "$GMObject":"",
-  "%Name":"obj_aubrey",
+  "%Name":"obj_FO_classroom1_down",
   "eventList":[
     {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":4,"eventType":6,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
   ],
   "managed":true,
-  "name":"obj_aubrey",
+  "name":"obj_FO_classroom1_down",
   "overriddenProperties":[],
   "parent":{
-    "name":"Characters",
-    "path":"folders/Objects/Characters.yy",
+    "name":"FloorOne",
+    "path":"folders/Objects/HUD/FloorOne.yy",
   },
   "parentObjectId":null,
   "persistent":false,
@@ -30,8 +30,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"spr_aubrey",
-    "path":"sprites/spr_aubrey/spr_aubrey.yy",
+    "name":"spr_uparrow",
+    "path":"sprites/spr_uparrow/spr_uparrow.yy",
   },
   "spriteMaskId":null,
   "visible":true,

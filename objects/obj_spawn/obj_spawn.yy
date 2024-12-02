@@ -1,15 +1,15 @@
 {
   "$GMObject":"",
-  "%Name":"obj_spawn",
+  "%Name":"obj_FO_classroom2_down",
   "eventList":[
-    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":0,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
+    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":4,"eventType":6,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
   ],
   "managed":true,
-  "name":"obj_spawn",
+  "name":"obj_FO_classroom2_down",
   "overriddenProperties":[],
   "parent":{
-    "name":"Floor 1",
-    "path":"folders/Objects/Background/Floor 1.yy",
+    "name":"FloorOne",
+    "path":"folders/Objects/HUD/FloorOne.yy",
   },
   "parentObjectId":null,
   "persistent":false,
@@ -30,8 +30,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"spr_spawn",
-    "path":"sprites/spr_spawn/spr_spawn.yy",
+    "name":"spr_uparrow",
+    "path":"sprites/spr_uparrow/spr_uparrow.yy",
   },
   "spriteMaskId":null,
   "visible":true,

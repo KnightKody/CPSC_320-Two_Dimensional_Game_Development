@@ -6,28 +6,22 @@
   "inheritCreationOrder":false,
   "inheritLayers":false,
   "instanceCreationOrder":[
-<<<<<<< HEAD:rooms/spawn/spawn.yy
-    {"name":"inst_19B4F940","path":"rooms/spawn/spawn.yy",},
-    {"name":"inst_1A228966","path":"rooms/spawn/spawn.yy",},
-    {"name":"inst_64927945","path":"rooms/spawn/spawn.yy",},
-=======
     {"name":"inst_67832E76","path":"rooms/FO_spawn/FO_spawn.yy",},
->>>>>>> e845a584645dc8e317a54407eadd473eb532f80c:rooms/FO_spawn/FO_spawn.yy
+    {"name":"inst_2D7FF781","path":"rooms/FO_spawn/FO_spawn.yy",},
+    {"name":"inst_62EA4DDA","path":"rooms/FO_spawn/FO_spawn.yy",},
+    {"name":"inst_68CEF085","path":"rooms/FO_spawn/FO_spawn.yy",},
+    {"name":"inst_ECFA6D8","path":"rooms/FO_spawn/FO_spawn.yy",},
   ],
   "isDnd":false,
   "layers":[
     {"$GMRInstanceLayer":"","%Name":"Instances","depth":0,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"instances":[
-<<<<<<< HEAD:rooms/spawn/spawn.yy
-        {"$GMRInstance":"v1","%Name":"inst_19B4F940","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_19B4F940","objectId":{"name":"obj_spawn","path":"objects/obj_spawn/obj_spawn.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":0.4761905,"scaleY":0.36507937,"x":960.0,"y":544.0,},
-        {"$GMRInstance":"v1","%Name":"inst_1A228966","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_1A228966","objectId":{"name":"obj_aubrey","path":"objects/obj_aubrey/obj_aubrey.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":3008.0,"y":96.0,},
-        {"$GMRInstance":"v1","%Name":"inst_64927945","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_64927945","objectId":{"name":"obj_aubrey","path":"objects/obj_aubrey/obj_aubrey.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":1312.0,"y":768.0,},
-      ],"layers":[],"name":"Instances","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
-    {"$GMRBackgroundLayer":"","%Name":"Background","animationFPS":15.0,"animationSpeedType":0,"colour":4278190080,"depth":100,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"hspeed":0.0,"htiled":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Background","properties":[],"resourceType":"GMRBackgroundLayer","resourceVersion":"2.0","spriteId":null,"stretch":false,"userdefinedAnimFPS":false,"userdefinedDepth":false,"visible":true,"vspeed":0.0,"vtiled":false,"x":0,"y":0,},
-=======
         {"$GMRInstance":"v1","%Name":"inst_67832E76","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_67832E76","objectId":{"name":"obj_FO_spawn_left","path":"objects/obj_FO_spawn_left/obj_FO_spawn_left.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":2.0,"scaleY":2.0,"x":0.0,"y":480.0,},
+        {"$GMRInstance":"v1","%Name":"inst_2D7FF781","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_2D7FF781","objectId":{"name":"obj_INV","path":"objects/obj_INV/obj_INV.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":2.6494846,"scaleY":11.434782,"x":111.17526,"y":272.0,},
+        {"$GMRInstance":"v1","%Name":"inst_62EA4DDA","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_62EA4DDA","objectId":{"name":"obj_Chocolate_Bar","path":"objects/obj_Chocolate_Bar/obj_Chocolate_Bar.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":0.2,"scaleY":0.2,"x":352.0,"y":96.0,},
+        {"$GMRInstance":"v1","%Name":"inst_68CEF085","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_68CEF085","objectId":{"name":"obj_Bolts","path":"objects/obj_Bolts/obj_Bolts.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":0.2,"scaleY":0.2,"x":288.0,"y":160.0,},
+        {"$GMRInstance":"v1","%Name":"inst_ECFA6D8","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_ECFA6D8","objectId":{"name":"obj_Cooling_Vent","path":"objects/obj_Cooling_Vent/obj_Cooling_Vent.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":0.2,"scaleY":0.2,"x":448.0,"y":96.0,},
       ],"layers":[],"name":"Instances","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
     {"$GMRBackgroundLayer":"","%Name":"Background","animationFPS":30.0,"animationSpeedType":0,"colour":4294967295,"depth":100,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"hspeed":0.0,"htiled":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Background","properties":[],"resourceType":"GMRBackgroundLayer","resourceVersion":"2.0","spriteId":{"name":"spr_spawn","path":"sprites/spr_spawn/spr_spawn.yy",},"stretch":true,"userdefinedAnimFPS":false,"userdefinedDepth":false,"visible":true,"vspeed":0.0,"vtiled":false,"x":0,"y":0,},
->>>>>>> e845a584645dc8e317a54407eadd473eb532f80c:rooms/FO_spawn/FO_spawn.yy
   ],
   "name":"FO_spawn",
   "parent":{
