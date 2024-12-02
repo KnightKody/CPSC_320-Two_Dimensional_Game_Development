@@ -30,8 +30,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"spr_uparrow",
-    "path":"sprites/spr_uparrow/spr_uparrow.yy",
+    "name":"spr_frontarrow",
+    "path":"sprites/spr_frontarrow/spr_frontarrow.yy",
   },
   "spriteMaskId":null,
   "visible":true,

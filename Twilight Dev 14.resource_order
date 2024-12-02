@@ -6,6 +6,8 @@
     {"name":"Notes","order":13,"path":"folders/Notes.yy",},
     {"name":"Objects","order":9,"path":"folders/Objects.yy",},
     {"name":"Background","order":4,"path":"folders/Objects/Background.yy",},
+    {"name":"Floor 1","order":3,"path":"folders/Objects/Background/Floor 1.yy",},
+    {"name":"Floor 2","order":4,"path":"folders/Objects/Background/Floor 2.yy",},
     {"name":"Characters","order":1,"path":"folders/Objects/Characters.yy",},
     {"name":"FloorOne","order":1,"path":"folders/Objects/HUD/FloorOne.yy",},
     {"name":"FloorTwo","order":2,"path":"folders/Objects/HUD/FloorTwo.yy",},
@@ -37,6 +39,7 @@
     {"name":"obj_aubrey","order":2,"path":"objects/obj_aubrey/obj_aubrey.yy",},
     {"name":"obj_backtomenu","order":1,"path":"objects/obj_backtomenu/obj_backtomenu.yy",},
 <<<<<<< HEAD
+<<<<<<< HEAD
     {"name":"obj_hallway","order":1,"path":"objects/obj_hallway/obj_hallway.yy",},
     {"name":"obj_hallway1_1","order":2,"path":"objects/obj_hallway1_1/obj_hallway1_1.yy",},
     {"name":"obj_hallway1","order":1,"path":"objects/obj_hallway1/obj_hallway1.yy",},
@@ -45,9 +48,10 @@
 =======
     {"name":"obj_FO_classroom1_down","order":12,"path":"objects/obj_FO_classroom1_down/obj_FO_classroom1_down.yy",},
     {"name":"obj_FO_classroom2_down","order":16,"path":"objects/obj_FO_classroom2_down/obj_FO_classroom2_down.yy",},
+=======
+>>>>>>> parent of e845a58 (PlaceHolderRooms)
     {"name":"obj_FO_hallway_down","order":1,"path":"objects/obj_FO_hallway_down/obj_FO_hallway_down.yy",},
     {"name":"obj_FO_hallway_right","order":2,"path":"objects/obj_FO_hallway_right/obj_FO_hallway_right.yy",},
-    {"name":"obj_FO_hallway1_up","order":13,"path":"objects/obj_FO_hallway1_up/obj_FO_hallway1_up.yy",},
     {"name":"obj_FO_hallway2_left","order":3,"path":"objects/obj_FO_hallway2_left/obj_FO_hallway2_left.yy",},
     {"name":"obj_FO_hallway2_right","order":4,"path":"objects/obj_FO_hallway2_right/obj_FO_hallway2_right.yy",},
     {"name":"obj_FO_hallway2_up","order":10,"path":"objects/obj_FO_hallway2_up/obj_FO_hallway2_up.yy",},
@@ -55,20 +59,16 @@
     {"name":"obj_FO_hallway3_left","order":5,"path":"objects/obj_FO_hallway3_left/obj_FO_hallway3_left.yy",},
     {"name":"obj_FO_hallway4_left","order":7,"path":"objects/obj_FO_hallway4_left/obj_FO_hallway4_left.yy",},
     {"name":"obj_FO_hallway4_right","order":8,"path":"objects/obj_FO_hallway4_right/obj_FO_hallway4_right.yy",},
-    {"name":"obj_FO_hallway4_up","order":11,"path":"objects/obj_FO_hallway4_up/obj_FO_hallway4_up.yy",},
     {"name":"obj_FO_hallway5_left","order":9,"path":"objects/obj_FO_hallway5_left/obj_FO_hallway5_left.yy",},
-    {"name":"obj_FO_hallway6_left","order":15,"path":"objects/obj_FO_hallway6_left/obj_FO_hallway6_left.yy",},
-    {"name":"obj_FO_hallway6_up","order":14,"path":"objects/obj_FO_hallway6_up/obj_FO_hallway6_up.yy",},
-    {"name":"obj_FT_classroom1_down","order":6,"path":"objects/obj_FT_classroom1_down/obj_FT_classroom1_down.yy",},
-    {"name":"obj_FT_classroom2_down","order":10,"path":"objects/obj_FT_classroom2_down/obj_FT_classroom2_down.yy",},
     {"name":"obj_FT_hallway_down","order":1,"path":"objects/obj_FT_hallway_down/obj_FT_hallway_down.yy",},
     {"name":"obj_FT_hallway_up","order":2,"path":"objects/obj_FT_hallway_up/obj_FT_hallway_up.yy",},
     {"name":"obj_FT_hallway1_left","order":5,"path":"objects/obj_FT_hallway1_left/obj_FT_hallway1_left.yy",},
-    {"name":"obj_FT_hallway1_up","order":8,"path":"objects/obj_FT_hallway1_up/obj_FT_hallway1_up.yy",},
     {"name":"obj_FT_hallway2_left","order":4,"path":"objects/obj_FT_hallway2_left/obj_FT_hallway2_left.yy",},
     {"name":"obj_FT_hallway2_up","order":3,"path":"objects/obj_FT_hallway2_up/obj_FT_hallway2_up.yy",},
-    {"name":"obj_FT_hallway3_left","order":7,"path":"objects/obj_FT_hallway3_left/obj_FT_hallway3_left.yy",},
-    {"name":"obj_FT_hallway3_up","order":9,"path":"objects/obj_FT_hallway3_up/obj_FT_hallway3_up.yy",},
+    {"name":"obj_hallway","order":1,"path":"objects/obj_hallway/obj_hallway.yy",},
+    {"name":"obj_hallway1_1","order":2,"path":"objects/obj_hallway1_1/obj_hallway1_1.yy",},
+    {"name":"obj_hallway1","order":1,"path":"objects/obj_hallway1/obj_hallway1.yy",},
+    {"name":"obj_hallway2","order":2,"path":"objects/obj_hallway2/obj_hallway2.yy",},
     {"name":"obj_name","order":8,"path":"objects/obj_name/obj_name.yy",},
 >>>>>>> e845a584645dc8e317a54407eadd473eb532f80c
     {"name":"obj_natelamp","order":1,"path":"objects/obj_natelamp/obj_natelamp.yy",},
@@ -83,6 +83,7 @@
     {"name":"parent_leftarrow","order":7,"path":"objects/parent_leftarrow/parent_leftarrow.yy",},
     {"name":"parent_rightarrow","order":6,"path":"objects/parent_rightarrow/parent_rightarrow.yy",},
 <<<<<<< HEAD
+<<<<<<< HEAD
     {"name":"hallway","order":2,"path":"rooms/hallway/hallway.yy",},
     {"name":"hallway1","order":1,"path":"rooms/hallway1/hallway1.yy",},
     {"name":"hallway2_2","order":1,"path":"rooms/hallway2_2/hallway2_2.yy",},
@@ -91,15 +92,14 @@
 =======
     {"name":"FO_classroom1","order":7,"path":"rooms/FO_classroom1/FO_classroom1.yy",},
     {"name":"FO_classroom2","order":9,"path":"rooms/FO_classroom2/FO_classroom2.yy",},
+=======
+>>>>>>> parent of e845a58 (PlaceHolderRooms)
     {"name":"FO_hallway1","order":1,"path":"rooms/FO_hallway1/FO_hallway1.yy",},
     {"name":"FO_hallway2","order":3,"path":"rooms/FO_hallway2/FO_hallway2.yy",},
     {"name":"FO_hallway3","order":4,"path":"rooms/FO_hallway3/FO_hallway3.yy",},
     {"name":"FO_hallway4","order":5,"path":"rooms/FO_hallway4/FO_hallway4.yy",},
     {"name":"FO_hallway5","order":6,"path":"rooms/FO_hallway5/FO_hallway5.yy",},
-    {"name":"FO_hallway6","order":8,"path":"rooms/FO_hallway6/FO_hallway6.yy",},
     {"name":"FO_spawn","order":2,"path":"rooms/FO_spawn/FO_spawn.yy",},
-    {"name":"FT_classroom1","order":4,"path":"rooms/FT_classroom1/FT_classroom1.yy",},
-    {"name":"FT_classroom2","order":5,"path":"rooms/FT_classroom2/FT_classroom2.yy",},
     {"name":"FT_hallway","order":2,"path":"rooms/FT_hallway/FT_hallway.yy",},
     {"name":"FT_hallway2","order":1,"path":"rooms/FT_hallway2/FT_hallway2.yy",},
     {"name":"FT_hallway3","order":3,"path":"rooms/FT_hallway3/FT_hallway3.yy",},
@@ -137,17 +137,11 @@
     {"name":"spr_hallway8","order":8,"path":"sprites/spr_hallway8/spr_hallway8.yy",},
 =======
     {"name":"spr_downarrow","order":9,"path":"sprites/spr_downarrow/spr_downarrow.yy",},
+    {"name":"spr_elevator_retake","order":10,"path":"sprites/spr_elevator_retake/spr_elevator_retake.yy",},
+    {"name":"spr_elevator2","order":3,"path":"sprites/spr_elevator2/spr_elevator2.yy",},
     {"name":"spr_ethan","order":3,"path":"sprites/spr_ethan/spr_ethan.yy",},
-    {"name":"spr_FO_classroom1","order":7,"path":"sprites/spr_FO_classroom1/spr_FO_classroom1.yy",},
-    {"name":"spr_FO_classroom2","order":9,"path":"sprites/spr_FO_classroom2/spr_FO_classroom2.yy",},
-    {"name":"spr_FO_classroom3","order":8,"path":"sprites/spr_FO_classroom3/spr_FO_classroom3.yy",},
-    {"name":"spr_FO_hallway1","order":1,"path":"sprites/spr_FO_hallway1/spr_FO_hallway1.yy",},
-    {"name":"spr_FO_hallway2","order":2,"path":"sprites/spr_FO_hallway2/spr_FO_hallway2.yy",},
-    {"name":"spr_FO_hallway3","order":3,"path":"sprites/spr_FO_hallway3/spr_FO_hallway3.yy",},
-    {"name":"spr_FO_hallway4","order":4,"path":"sprites/spr_FO_hallway4/spr_FO_hallway4.yy",},
-    {"name":"spr_FO_hallway5","order":5,"path":"sprites/spr_FO_hallway5/spr_FO_hallway5.yy",},
-    {"name":"spr_FO_hallway6","order":10,"path":"sprites/spr_FO_hallway6/spr_FO_hallway6.yy",},
     {"name":"spr_frontarrow","order":1,"path":"sprites/spr_frontarrow/spr_frontarrow.yy",},
+<<<<<<< HEAD
     {"name":"spr_FT_classroom1","order":8,"path":"sprites/spr_FT_classroom1/spr_FT_classroom1.yy",},
     {"name":"spr_FT_classroom2","order":6,"path":"sprites/spr_FT_classroom2/spr_FT_classroom2.yy",},
     {"name":"spr_FT_classroom3","order":9,"path":"sprites/spr_FT_classroom3/spr_FT_classroom3.yy",},
@@ -156,6 +150,20 @@
     {"name":"spr_FT_hallway2","order":1,"path":"sprites/spr_FT_hallway2/spr_FT_hallway2.yy",},
     {"name":"spr_FT_hallway3","order":10,"path":"sprites/spr_FT_hallway3/spr_FT_hallway3.yy",},
 >>>>>>> e845a584645dc8e317a54407eadd473eb532f80c
+=======
+    {"name":"spr_hallway1","order":1,"path":"sprites/spr_hallway1/spr_hallway1.yy",},
+    {"name":"spr_hallway2_1","order":5,"path":"sprites/spr_hallway2_1/spr_hallway2_1.yy",},
+    {"name":"spr_hallway2_2","order":2,"path":"sprites/spr_hallway2_2/spr_hallway2_2.yy",},
+    {"name":"spr_hallway2_3room","order":6,"path":"sprites/spr_hallway2_3room/spr_hallway2_3room.yy",},
+    {"name":"spr_hallway2_4","order":1,"path":"sprites/spr_hallway2_4/spr_hallway2_4.yy",},
+    {"name":"spr_hallway2","order":2,"path":"sprites/spr_hallway2/spr_hallway2.yy",},
+    {"name":"spr_hallway3","order":3,"path":"sprites/spr_hallway3/spr_hallway3.yy",},
+    {"name":"spr_hallway4__needretake","order":4,"path":"sprites/spr_hallway4__needretake/spr_hallway4__needretake.yy",},
+    {"name":"spr_hallway5__needretake","order":5,"path":"sprites/spr_hallway5__needretake/spr_hallway5__needretake.yy",},
+    {"name":"spr_hallway6__needretake","order":6,"path":"sprites/spr_hallway6__needretake/spr_hallway6__needretake.yy",},
+    {"name":"spr_hallway7","order":7,"path":"sprites/spr_hallway7/spr_hallway7.yy",},
+    {"name":"spr_hallway8","order":8,"path":"sprites/spr_hallway8/spr_hallway8.yy",},
+>>>>>>> parent of e845a58 (PlaceHolderRooms)
     {"name":"spr_kody","order":4,"path":"sprites/spr_kody/spr_kody.yy",},
     {"name":"spr_mainbutton","order":5,"path":"sprites/spr_mainbutton/spr_mainbutton.yy",},
     {"name":"spr_natelamp","order":1,"path":"sprites/spr_natelamp/spr_natelamp.yy",},
