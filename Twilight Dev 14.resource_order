@@ -87,6 +87,7 @@
     {"name":"FT_hallway2","order":1,"path":"rooms/FT_hallway2/FT_hallway2.yy",},
     {"name":"FT_hallway3","order":3,"path":"rooms/FT_hallway3/FT_hallway3.yy",},
     {"name":"Character","order":1,"path":"scripts/Character/Character.yy",},
+    {"name":"init_game","order":2,"path":"scripts/init_game/init_game.yy",},
     {"name":"Cooling_Vent","order":1,"path":"sprites/Cooling_Vent/Cooling_Vent.yy",},
     {"name":"Energy_Drink","order":1,"path":"sprites/Energy_Drink/Energy_Drink.yy",},
     {"name":"Key","order":2,"path":"sprites/Key/Key.yy",},

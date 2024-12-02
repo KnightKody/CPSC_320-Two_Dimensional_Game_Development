@@ -116,6 +116,7 @@
     {"id":{"name":"room_credit","path":"rooms/room_credit/room_credit.yy",},},
     {"id":{"name":"room_mainmenu","path":"rooms/room_mainmenu/room_mainmenu.yy",},},
     {"id":{"name":"Character","path":"scripts/Character/Character.yy",},},
+    {"id":{"name":"init_game","path":"scripts/init_game/init_game.yy",},},
     {"id":{"name":"Intro","path":"scripts/Intro/Intro.yy",},},
     {"id":{"name":"Bolts","path":"sprites/Bolts/Bolts.yy",},},
     {"id":{"name":"Chocolate_Bar","path":"sprites/Chocolate_Bar/Chocolate_Bar.yy",},},
