@@ -30,13 +30,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-<<<<<<< HEAD:objects/obj_hallway2/obj_hallway2.yy
-    "name":"spr_hallway2_needretake",
-    "path":"sprites/spr_hallway2_needretake/spr_hallway2_needretake.yy",
-=======
     "name":"spr_uparrow",
     "path":"sprites/spr_uparrow/spr_uparrow.yy",
->>>>>>> e845a584645dc8e317a54407eadd473eb532f80c:objects/obj_FT_hallway_up/obj_FT_hallway_up.yy
   },
   "spriteMaskId":null,
   "visible":true,

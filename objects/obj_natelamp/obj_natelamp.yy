@@ -29,7 +29,10 @@
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
   "solid":false,
-  "spriteId":null,
+  "spriteId":{
+    "name":"Nate_The_Lamp",
+    "path":"sprites/Nate_The_Lamp/Nate_The_Lamp.yy",
+  },
   "spriteMaskId":null,
   "visible":true,
 }

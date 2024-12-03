@@ -27,7 +27,10 @@
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
   "solid":false,
-  "spriteId":null,
+  "spriteId":{
+    "name":"Kia_The_Sock",
+    "path":"sprites/Kia_The_Sock/Kia_The_Sock.yy",
+  },
   "spriteMaskId":null,
   "visible":true,
 }
