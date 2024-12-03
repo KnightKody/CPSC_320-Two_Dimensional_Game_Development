@@ -2,7 +2,8 @@
   "$GMObject":"",
   "%Name":"obj_natelamp",
   "eventList":[
-    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":0,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
+    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":8,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
+    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":6,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
   ],
   "managed":true,
   "name":"obj_natelamp",
@@ -11,7 +12,10 @@
     "name":"Characters",
     "path":"folders/Objects/Characters.yy",
   },
-  "parentObjectId":null,
+  "parentObjectId":{
+    "name":"parent_button",
+    "path":"objects/parent_button/parent_button.yy",
+  },
   "persistent":false,
   "physicsAngularDamping":0.1,
   "physicsDensity":0.5,
@@ -30,8 +34,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"Nate_The_Lamp",
-    "path":"sprites/Nate_The_Lamp/Nate_The_Lamp.yy",
+    "name":"spr_Nate_The_Lamp",
+    "path":"sprites/spr_Nate_The_Lamp/spr_Nate_The_Lamp.yy",
   },
   "spriteMaskId":null,
   "visible":true,

@@ -1,6 +1,6 @@
 {
   "$GMSprite":"",
-  "%Name":"Nate_The_Lamp",
+  "%Name":"spr_Nate_The_Lamp",
   "bboxMode":0,
   "bbox_bottom":463,
   "bbox_left":64,
@@ -23,7 +23,7 @@
   "layers":[
     {"$GMImageLayer":"","%Name":"ef6b22e1-1824-4e5a-9f01-136763f55fbe","blendMode":0,"displayName":"default","isLocked":false,"name":"ef6b22e1-1824-4e5a-9f01-136763f55fbe","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
-  "name":"Nate_The_Lamp",
+  "name":"spr_Nate_The_Lamp",
   "nineSlice":null,
   "origin":0,
   "parent":{
@@ -35,7 +35,7 @@
   "resourceVersion":"2.0",
   "sequence":{
     "$GMSequence":"",
-    "%Name":"Nate_The_Lamp",
+    "%Name":"spr_Nate_The_Lamp",
     "autoRecord":true,
     "backdropHeight":768,
     "backdropImageOpacity":0.5,
@@ -59,7 +59,7 @@
       "resourceType":"KeyframeStore<MomentsEventKeyframe>",
       "resourceVersion":"2.0",
     },
-    "name":"Nate_The_Lamp",
+    "name":"spr_Nate_The_Lamp",
     "playback":1,
     "playbackSpeed":2.0,
     "playbackSpeedType":0,
@@ -71,13 +71,13 @@
     "tracks":[
       {"$GMSpriteFramesTrack":"","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<SpriteFrameKeyframe>":"","Keyframes":[
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"7609c831-8787-4d1e-bb67-79ec118b57da","path":"sprites/Nate_The_Lamp/Nate_The_Lamp.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"7609c831-8787-4d1e-bb67-79ec118b57da","path":"sprites/spr_Nate_The_Lamp/spr_Nate_The_Lamp.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
               },"Disabled":false,"id":"84230122-5a10-447f-bcf5-2ce4e585c7e5","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"a34f9b49-c580-4163-aee8-12f32fc3282b","path":"sprites/Nate_The_Lamp/Nate_The_Lamp.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"a34f9b49-c580-4163-aee8-12f32fc3282b","path":"sprites/spr_Nate_The_Lamp/spr_Nate_The_Lamp.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
               },"Disabled":false,"id":"16c427c1-2223-4a42-952b-9abfc770e349","IsCreationKey":false,"Key":1.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"90c8c7b8-3810-485a-8ddd-129c6e85f0c0","path":"sprites/Nate_The_Lamp/Nate_The_Lamp.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"90c8c7b8-3810-485a-8ddd-129c6e85f0c0","path":"sprites/spr_Nate_The_Lamp/spr_Nate_The_Lamp.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
               },"Disabled":false,"id":"aa9af943-01be-4039-a89f-dd9a0502d279","IsCreationKey":false,"Key":2.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
           ],"resourceType":"KeyframeStore<SpriteFrameKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"frames","resourceType":"GMSpriteFramesTrack","resourceVersion":"2.0","spriteId":null,"trackColour":0,"tracks":[],"traits":0,},
     ],

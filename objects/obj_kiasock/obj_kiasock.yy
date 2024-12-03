@@ -1,7 +1,10 @@
 {
   "$GMObject":"",
   "%Name":"obj_kiasock",
-  "eventList":[],
+  "eventList":[
+    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":6,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
+    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":8,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
+  ],
   "managed":true,
   "name":"obj_kiasock",
   "overriddenProperties":[],
@@ -9,7 +12,10 @@
     "name":"Characters",
     "path":"folders/Objects/Characters.yy",
   },
-  "parentObjectId":null,
+  "parentObjectId":{
+    "name":"parent_button",
+    "path":"objects/parent_button/parent_button.yy",
+  },
   "persistent":false,
   "physicsAngularDamping":0.1,
   "physicsDensity":0.5,
@@ -28,8 +34,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"Kia_The_Sock",
-    "path":"sprites/Kia_The_Sock/Kia_The_Sock.yy",
+    "name":"spr_Kia_The_Sock",
+    "path":"sprites/spr_Kia_The_Sock/spr_Kia_The_Sock.yy",
   },
   "spriteMaskId":null,
   "visible":true,
