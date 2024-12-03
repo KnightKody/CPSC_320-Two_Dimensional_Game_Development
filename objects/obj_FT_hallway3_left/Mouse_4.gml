@@ -2,4 +2,4 @@
 
 event_inherited();
 
-room_goto(FT_hallway2);
+room_goto(FT_hallway1);
