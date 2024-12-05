@@ -87,6 +87,7 @@
     {"name":"obj_Space_Panel","order":11,"path":"objects/obj_Space_Panel/obj_Space_Panel.yy",},
     {"name":"obj_spec_credits","order":2,"path":"objects/obj_spec_credits/obj_spec_credits.yy",},
     {"name":"obj_story","order":2,"path":"objects/obj_story/obj_story.yy",},
+    {"name":"obj_wall","order":11,"path":"objects/obj_wall/obj_wall.yy",},
     {"name":"parent_backarrow","order":3,"path":"objects/parent_backarrow/parent_backarrow.yy",},
     {"name":"parent_button","order":2,"path":"objects/parent_button/parent_button.yy",},
     {"name":"parent_frontarrow","order":5,"path":"objects/parent_frontarrow/parent_frontarrow.yy",},
@@ -149,5 +150,6 @@
     {"name":"spr_Nate_The_Lamp","order":1,"path":"sprites/spr_Nate_The_Lamp/spr_Nate_The_Lamp.yy",},
     {"name":"spr_textbox","order":4,"path":"sprites/spr_textbox/spr_textbox.yy",},
     {"name":"spr_uparrow","order":8,"path":"sprites/spr_uparrow/spr_uparrow.yy",},
+    {"name":"spr_wall","order":4,"path":"sprites/spr_wall/spr_wall.yy",},
   ],
 }
