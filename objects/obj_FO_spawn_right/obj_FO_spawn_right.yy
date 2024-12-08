@@ -37,5 +37,5 @@
     "path":"sprites/spr_frontarrow/spr_frontarrow.yy",
   },
   "spriteMaskId":null,
-  "visible":true,
+  "visible":false,
 }
