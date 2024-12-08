@@ -34,5 +34,5 @@
     "path":"sprites/spr_backarrow/spr_backarrow.yy",
   },
   "spriteMaskId":null,
-  "visible":false,
+  "visible":true,
 }

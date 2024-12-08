@@ -34,5 +34,5 @@
     "path":"sprites/spr_downarrow/spr_downarrow.yy",
   },
   "spriteMaskId":null,
-  "visible":false,
+  "visible":true,
 }
